@@ -25,4 +25,4 @@ ShareX | kuvaruutukaauppas ja kuvien editointi | `https://getshareX.com/`
 |github desktop | työpöytäsovellus versiohallintaan | `https://desktop.github.com` |
 | visuaali studio code | koodieditori | `https://visuaalistudio.com`
 |git |versionhallintaohjelma  |`https://git.scm.com`
-|visual studio community edition |microsoft kehitysmäpäristö c#-ohjelmointtiin |`https://visualstudio.microsofr.com/vs/community
+|visual studio community edition |microsoft kehitysmäpäristö c#-ohjelmointtiin |`https://visualstudio.microsofr.com/vs/community`
