@@ -20,9 +20,9 @@ virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nime
 virtuaalikonessen asennettiin aseuraavat sovellukset:
 | sovellus | käyttötarkastis | latausosote |
 |---|---|---|
-ShareX | kuvaruutukaauppas ja kuvien editointi | ´https://getshareX.com/´
- |draw.io desktop |kaavioiden piirto-ohjelma |´https:/7github.com/jgraph/draio-desktop´
-|github desktop | työpöytäsovellus versiohallintaan | ´https://desktop.github.com´ |
-| visuaali studio code | koodieditori | ´https://visuaalistudio.com´
-|git |versionhallintaohjelma  |´https://git.scm.com´
-|visual studio community edition |microsoft kehitysmäpäristö c#-ohjelmointtiin |´https://visualstudio.microsofr.com/vs/community
+ShareX | kuvaruutukaauppas ja kuvien editointi | `https://getshareX.com/´
+ |draw.io desktop |kaavioiden piirto-ohjelma |`https://github.com/jgraph/draio-desktop´
+|github desktop | työpöytäsovellus versiohallintaan | `https://desktop.github.com´ |
+| visuaali studio code | koodieditori | `https://visuaalistudio.com´
+|git |versionhallintaohjelma  |`https://git.scm.com´
+|visual studio community edition |microsoft kehitysmäpäristö c#-ohjelmointtiin |`https://visualstudio.microsofr.com/vs/community
